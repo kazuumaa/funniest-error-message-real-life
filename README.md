@@ -1,8 +1,8 @@
 # Funniest Error Message for Real Life
 
 [![make.fun](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
-[![rank](https://make.fun/badge/kazuumaa/funniest-error-message-real-life/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
-[![reward](https://make.fun/badge/kazuumaa/funniest-error-message-real-life/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/kazuumaa/funniest-error-message-real-life/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/kazuumaa/funniest-error-message-real-life/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
 Entry for make.fun's **Funniest Error Message for Real Life Wins** bounty:
 one original single-sentence error message (at most 25 words) for an
